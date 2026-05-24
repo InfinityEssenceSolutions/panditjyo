@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Pandit Ram | Vedic Astrology & Marriage Solutions - Divine Guidance</title>
+  <!-- Google Fonts: Elegant & Modern Indian Fusion -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Swiper JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F8F5F0;
+      color: #2C2824;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .hero-title, .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+    }
+
+    /* FRESH, EARTHY & SPIRITUAL PALETTE - NO ORANGE, NO RED */
+    :root {
+      --sandalwood: #C2A88D;       /* warm sand beige */
+      --deep-teal: #2F6B5E;        /* serene green-teal main accent */
+      --forest-shadow: #2A5A4F;    /* darker teal for hover */
+      --golden-mustard: #D4AF37;    /* soft gold for highlights */
+      --creamy-lotus: #F2EBE1;      /* off-white cream */
+      --slate-ink: #3D3A36;         /* dark grey for text */
+      --stone-gray: #7E6B5E;        /* muted brown-gray */
+      --pale-sage: #E2E6D9;         /* light sage background */
+      --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.04), 0 8px 10px -6px rgba(0,0,0,0.02);
+      --shadow-md: 0 20px 30px -12px rgba(0,0,0,0.08);
+      --card-border: #EADDCB;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(255, 252, 245, 0.96);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #EADDCB;
+    }
+
+    .nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--deep-teal);
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: var(--golden-mustard);
+      font-weight: 800;
+    }
+    .logo i {
+      font-size: 1.6rem;
+      color: var(--sandalwood);
+      margin-left: 6px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #5A4A3A;
+      transition: 0.2s;
+      font-size: 0.98rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--deep-teal);
+      border-bottom: 2px solid var(--golden-mustard);
+    }
+
+    /* Buttons - Teal based */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--deep-teal);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.8rem;
+      border-radius: 44px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.25s ease;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(47,107,94,0.15);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--deep-teal);
+      color: var(--deep-teal);
+    }
+    .btn-outline:hover {
+      background: var(--deep-teal);
+      color: white;
+      transform: translateY(-3px);
+    }
+    .btn:hover {
+      background: var(--forest-shadow);
+      transform: translateY(-3px);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(125deg, #FDF9F2 0%, #F4EDE2 100%);
+      padding: 4rem 0 3.5rem;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .hero-title {
+      font-size: 3.2rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: var(--slate-ink);
+    }
+    .hero-title i {
+      color: var(--golden-mustard);
+    }
+    .hero-text {
+      font-size: 1rem;
+      margin: 1rem 0 1.8rem;
+      color: #5F5243;
+    }
+    .hero-badge {
+      background: #E9E0D3;
+      display: inline-block;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--deep-teal);
+      margin-bottom: 1rem;
+    }
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 2rem;
+      box-shadow: var(--shadow-md);
+      border: 5px solid white;
+      object-fit: cover;
+    }
+
+    /* Section titles */
+    section {
+      padding: 5rem 0;
+    }
+    .section-title {
+      font-size: 2.6rem;
+      text-align: center;
+      margin-bottom: 3rem;
+      position: relative;
+      color: #2C3A35;
+    }
+    .section-title:after {
+      content: '❁';
+      font-size: 1.8rem;
+      color: var(--golden-mustard);
+      display: block;
+      line-height: 0.6;
+      letter-spacing: 6px;
+    }
+
+    /* Cards grid */
+    .services-grid, .process-grid, .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 2rem;
+    }
+    .service-card, .process-card, .reason-card {
+      background: white;
+      padding: 2rem 1.5rem;
+      border-radius: 2rem;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--card-border);
+    }
+    .service-card:hover, .process-card:hover {
+      transform: translateY(-7px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--sandalwood);
+    }
+    .card-icon {
+      font-size: 2.8rem;
+      color: var(--deep-teal);
+      margin-bottom: 1.2rem;
+    }
+    .service-card h3, .process-card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 0.7rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      color: var(--slate-ink);
+    }
+
+    /* Process steps */
+    .process-card i {
+      background: #F4EFE8;
+      padding: 0.8rem;
+      border-radius: 100px;
+      width: 75px;
+      height: 75px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+    }
+
+    /* Portfolio Swiper */
+    .portfolio-swiper .swiper-slide {
+      transition: transform 0.3s;
+    }
+    .portfolio-item {
+      background: white;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 1.2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .portfolio-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+    .portfolio-item:hover .portfolio-img {
+      transform: scale(1.02);
+    }
+    .portfolio-item h4 {
+      margin: 1rem 0 0.4rem;
+      font-size: 1.35rem;
+      color: var(--deep-teal);
+    }
+    .portfolio-item p {
+      color: #6B5C4E;
+    }
+
+    /* Testimonial Swiper */
+    .testimonial-swiper {
+      padding: 1rem 0 2rem;
+    }
+    .testimonial-slide {
+      background: #FFFFFFE6;
+      backdrop-filter: blur(2px);
+      padding: 2rem;
+      border-radius: 2rem;
+      box-shadow: var(--shadow-sm);
+      margin: 0.5rem;
+      border: 1px solid #F0E2D0;
+    }
+    .testimonial-text {
+      font-style: italic;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      color: #4A4036;
+    }
+    .client-name {
+      font-weight: 800;
+      color: var(--deep-teal);
+      margin-top: 0.5rem;
+    }
+    .client-title {
+      font-size: 0.8rem;
+      color: #9B8570;
+    }
+    .stars {
+      color: var(--golden-mustard);
+      margin-bottom: 0.6rem;
+      letter-spacing: 2px;
+    }
+    .swiper-button-next, .swiper-button-prev {
+      color: var(--sandalwood);
+      background: rgba(194,168,141,0.12);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+    }
+    .swiper-button-next:after, .swiper-button-prev:after {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    /* Quote section - earthy calm */
+    .quote-section {
+      background: linear-gradient(115deg, #3A6B5F, #598B7A);
+      color: white;
+      text-align: center;
+      border-radius: 3rem;
+      margin: 1rem auto;
+      padding: 3rem 2rem;
+      box-shadow: var(--shadow-md);
+    }
+    .quote-section h3 i {
+      color: #F9E2A1;
+    }
+    .quote-form input, .quote-form select {
+      padding: 0.85rem 1.5rem;
+      border-radius: 60px;
+      border: none;
+      min-width: 220px;
+      font-family: 'Inter', sans-serif;
+      background: #FFFBF5;
+    }
+
+    /* Footer */
+    footer {
+      background: #2D3B36;
+      color: #E2D9CF;
+      padding: 2.5rem 0;
+      text-align: center;
+      border-top: 4px solid var(--golden-mustard);
+    }
+
+    @media (max-width: 850px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .nav-links {
+        gap: 1rem;
+        margin-top: 0.6rem;
+        justify-content: center;
+      }
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25B87A;
+      color: white;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: 0.2s;
+      z-index: 99;
+    }
+    .floating-whatsapp:hover {
+      transform: scale(1.08);
+      background: #1E9E6A;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">Pandit<span>Ram</span> <i class="fas fa-om"></i></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Meet Process</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Blessings</a></li>
+      <li><a href="#free-quote" class="btn-outline" style="padding:0.3rem 1.2rem;">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-badge"><i class="fas fa-chart-line"></i> Astrology Has Every Solution</div>
+      <h1 class="hero-title">Marriage & Cosmic <br> Harmony <i class="fas fa-star-and-crescent"></i></h1>
+      <p class="hero-text">Tell your problem — We will rectify with Vedic Astrology. From relationships to career, let the divine stars illuminate your destiny.</p>
+      <a href="#free-quote" class="btn"><i class="fab fa-whatsapp"></i> Consult Pandit Ji</a>
+      <a href="#process" class="btn-outline btn" style="margin-left: 1rem;"><i class="fas fa-calendar-alt"></i> Meet Process</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://picsum.photos/id/128/600/500" alt="Vedic Astrology Symbolic" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Celestial Guidance for Life</h2>
+    <div class="services-grid">
+      <div class="service-card"><div class="card-icon"><i class="fas fa-heartbeat"></i></div><h3>Romance & Marriage</h3><p>Happy married life? Our matchmaking analysis predicts what's right for you. Reach now for relationship solutions & love compatibility.</p></div>
+      <div class="service-card"><div class="card-icon"><i class="fas fa-graduation-cap"></i></div><h3>Education & Wisdom</h3><p>Higher studies on your mind? We guide you to the best academic path and overcome obstacles with Vedic blessings.</p></div>
+      <div class="service-card"><div class="card-icon"><i class="fas fa-chart-line"></i></div><h3>Business Growth</h3><p>Wish to expand? Seek all solutions here. Astrological remedies for partnerships, success & abundance.</p></div>
+      <div class="service-card"><div class="card-icon"><i class="fas fa-rupee-sign"></i></div><h3>Wealth & Prosperity</h3><p>Suffering monetary losses? Doshas in horoscope? Get the right remedies for financial stability & ancestral peace.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Simple Meet Process -->
+<section id="process" style="background: #FCF9F4;">
+  <div class="container">
+    <h2 class="section-title">Our Sacred Meet Process</h2>
+    <div class="process-grid">
+      <div class="process-card"><i class="fab fa-whatsapp" style="color:#2C9B6B;"></i><h3>WhatsApp Chat</h3><p>Reach out directly via WhatsApp — quick & convenient way to schedule a meeting or get instant guidance.</p><a href="#" class="btn-outline btn" style="margin-top:1rem;"><i class="fab fa-whatsapp"></i> Chat Now</a></div>
+      <div class="process-card"><i class="fas fa-envelope-open-text" style="color:#A28B6F;"></i><h3>Email Inquiry</h3><p>Send us an email with preferred time, we'll get back promptly to confirm details & astrological session.</p><a href="#" class="btn-outline btn" style="margin-top:1rem;"><i class="fas fa-paper-plane"></i> Email Us</a></div>
+      <div class="process-card"><i class="fas fa-phone-alt" style="color:#598B7A;"></i><h3>Phone Call</h3><p>Give us a call during business hours, our friendly team assists in scheduling a meeting with Pandit Ram.</p><a href="#" class="btn-outline btn" style="margin-top:1rem;"><i class="fas fa-phone"></i> Call Now</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Swiper -->
+<section id="portfolio">
+  <div class="container">
+    <h2 class="section-title">Our Portfolio | Divine Outcomes</h2>
+    <div class="swiper portfolio-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="portfolio-item"><img class="portfolio-img" src="https://picsum.photos/id/30/600/400" alt="Harmonious Relationships"><h4>Harmonious Relationships</h4><p>Astrological compatibility leads to better communication & stronger bonds.</p></div></div>
+        <div class="swiper-slide"><div class="portfolio-item"><img class="portfolio-img" src="https://picsum.photos/id/20/600/400" alt="Financial Stability"><h4>Financial Stability</h4><p>Align favorable influences → improved decisions & prosperity.</p></div></div>
+        <div class="swiper-slide"><div class="portfolio-item"><img class="portfolio-img" src="https://picsum.photos/id/26/600/400" alt="Career Success"><h4>Career Success</h4><p>Recognizing vocational strengths, guide toward fulfilling paths.</p></div></div>
+        <div class="swiper-slide"><div class="portfolio-item"><img class="portfolio-img" src="https://picsum.photos/id/88/600/400" alt="Emotional Wellbeing"><h4>Emotional Well-Being</h4><p>Astrological insights promote resilience & navigate challenges.</p></div></div>
+        <div class="swiper-slide"><div class="portfolio-item"><img class="portfolio-img" src="https://picsum.photos/id/42/600/400" alt="Marriage Counseling"><h4>Marriage Harmony</h4><p>Reuniting couples & love marriage success stories.</p></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Reasons for choosing us -->
+<section style="background: #FCF6EF;">
+  <div class="container">
+    <h2 class="section-title">Why Choose Pandit Ram?</h2>
+    <div class="reasons-grid">
+      <div class="reason-card"><i class="fas fa-chart-simple card-icon"></i><h3>Vedic Authenticity</h3><p>Rooted in ancient Jyotish with modern approach, over 20+ years of experience.</p></div>
+      <div class="reason-card"><i class="fas fa-globe card-icon"></i><h3>Global Clients</h3><p>Trusted by thousands worldwide for marriage & career solutions.</p></div>
+      <div class="reason-card"><i class="fas fa-hand-holding-heart card-icon"></i><h3>100% Confidential</h3><p>Privacy assured. All discussions & remedies kept sacred.</p></div>
+      <div class="reason-card"><i class="fas fa-clock card-icon"></i><h3>Timely Remedies</h3><p>Practical gemstones, mantras & yagyas for fast results.</p></div>
+    </div>
+    <div style="margin-top: 2rem; text-align: center; background: #F2E8DD; border-radius: 2rem; padding: 2rem;">
+      <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--golden-mustard);"></i>
+      <p style="max-width: 700px; margin: 1rem auto; font-size: 1rem;">Even the all-powerful Pointing has no control about the blind texts — one day a small line of blind text by the name of Lorem Ipsum decided to leave. But here, real astrological wisdom transforms lives.</p>
+      <div style="display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap;"><span><i class="fas fa-check-circle" style="color: var(--deep-teal);"></i> Spiritual lineage</span><span><i class="fas fa-check-circle"></i> Personalized Poojas</span><span><i class="fas fa-check-circle"></i> 24/7 Support</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Get a Free Quote Section -->
+<section id="free-quote" class="container">
+  <div class="quote-section">
+    <h3><i class="fas fa-moon"></i> Get a Free Astro Quote</h3>
+    <p>Share your birth details or query – our astrologer will revert with auspicious guidance</p>
+    <div class="quote-form">
+      <input type="text" placeholder="Your Name" id="quoteName">
+      <input type="email" placeholder="Email / WhatsApp Number">
+      <select id="serviceSelect">
+        <option>Marriage Compatibility</option><option>Career Guidance</option><option>Wealth & Finance</option><option>Education</option>
+      </select>
+      <button id="submitQuote" class="btn">Request Free Quote <i class="fas fa-arrow-right"></i></button>
+    </div>
+    <div id="quoteMsg" style="margin-top: 1rem; font-size: 0.9rem; font-weight: 500;"></div>
+  </div>
+</section>
+
+<!-- Testimonials Swiper -->
+<section id="testimonials" style="background: #FEFCF8;">
+  <div class="container">
+    <h2 class="section-title">Blessings from Devotees</h2>
+    <div class="swiper testimonial-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="testimonial-slide"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testimonial-text">“I was amazed by the accuracy. Pandit Ram's remedies healed my marriage. Now we have deeper understanding and love.”</p><div class="client-name">Meera Sharma</div><div class="client-title">Homemaker</div></div></div>
+        <div class="swiper-slide"><div class="testimonial-slide"><div class="stars">★★★★★</div><p class="testimonial-text">“Astrology has been a source of comfort and clarity. My career roadmap given by Pandit Ji worked wonders. Got promoted within 3 months!”</p><div class="client-name">Rohan Verma</div><div class="client-title">Marketing Lead</div></div></div>
+        <div class="swiper-slide"><div class="testimonial-slide"><div class="stars">★★★★★</div><p class="testimonial-text">“Our relationship was struggling. After matching kundli and remedies, we are now happily married. Jai Shri Ram!”</p><div class="client-name">Anjali & Karthik</div><div class="client-title">Happy Couple</div></div></div>
+        <div class="swiper-slide"><div class="testimonial-slide"><div class="stars">★★★★★</div><p class="testimonial-text">“Pandit Ram helped me recover from financial losses. Genuine and divine guidance. Highly recommended for wealth issues.”</p><div class="client-name">Sunil Gupta</div><div class="client-title">Businessman</div></div></div>
+        <div class="swiper-slide"><div class="testimonial-slide"><div class="stars">★★★★★</div><p class="testimonial-text">“Even the all-powerful Pointing — Pandit Ji's rituals changed my perspective! He helped my daughter’s education & career.”</p><div class="client-name">Lakshmi Devi</div><div class="client-title">Teacher</div></div></div>
+        <div class="swiper-slide"><div class="testimonial-slide"><div class="stars">★★★★★</div><p class="testimonial-text">“Insightful birth chart reading! I feel more empowered and aware of my strengths. Thank you for bringing positivity.”</p><div class="client-name">Pavan Kumar</div><div class="client-title">Interface Designer</div></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="logo" style="color:#CFC5B6; margin-bottom:0.5rem;">Pandit<span style="color:#E2C184;">Ram</span> <i class="fas fa-om"></i></div>
+    <p>Vedic Astrology for Marriage, Career & Wealth · Sacred Remedies & Horoscope Analysis</p>
+    <div style="margin: 1rem 0;"><i class="fas fa-phone-alt"></i> +91 98765 43210  |  <i class="fab fa-whatsapp"></i> WhatsApp: +91 98765 43210  |  <i class="far fa-envelope"></i> connect@panditram.com</div>
+    <p style="font-size: 0.8rem;">© 2025 Pandit Ram — All rights reserved. Divine blessings.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/919876543210" class="floating-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const portfolioSwiper = new Swiper('.portfolio-swiper', {
+    slidesPerView: 1,
+    spaceBetween: 24,
+    pagination: { el: '.swiper-pagination', clickable: true, dynamicBullets: true },
+    breakpoints: { 640: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } },
+    loop: true,
+    autoplay: { delay: 3200, disableOnInteraction: false }
+  });
+
+  const testimonialSwiper = new Swiper('.testimonial-swiper', {
+    slidesPerView: 1,
+    spaceBetween: 28,
+    pagination: { el: '.swiper-pagination', clickable: true },
+    navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+    breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } },
+    loop: true,
+    autoplay: { delay: 4500, disableOnInteraction: false }
+  });
+
+  const quoteBtn = document.getElementById('submitQuote');
+  const quoteMsgDiv = document.getElementById('quoteMsg');
+  if(quoteBtn) {
+    quoteBtn.addEventListener('click', function(e) {
+      const nameInput = document.getElementById('quoteName');
+      const name = nameInput ? nameInput.value.trim() : '';
+      if(name === "") {
+        quoteMsgDiv.innerHTML = '<span style="color:#DCC9A8; background:#2D4A40; padding:0.3rem 1rem; border-radius:40px;">🙏 Please enter your name for a blessed astrological quote.</span>';
+        return;
+      }
+      quoteMsgDiv.innerHTML = '<span style="color:#F9F1DF; background:#366A5B; padding:0.4rem 1rem; border-radius:40px;">✨ Thank you ' + name + '! Pandit Ram will contact you soon with divine guidance. Jai Shri Ram ✨</span>';
+      setTimeout(() => { if(quoteMsgDiv) quoteMsgDiv.innerHTML = ''; }, 5500);
+      if(nameInput) nameInput.value = '';
+    });
+  }
+
+  const sections = document.querySelectorAll('section, .hero');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 120;
+      if(pageYOffset >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if(link.getAttribute('href') === `#${current}`) link.classList.add('active');
+      else if(current === null && link.getAttribute('href') === '#home') link.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
